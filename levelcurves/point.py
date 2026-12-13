@@ -12,7 +12,13 @@ class Point:
         self.cluster_id = Point.NOT_ASSIGNED_TO_CLUSTER
 
 
-def distance(q: Point, p: Point):
-    dx = p.x - q.x
-    dy = p.y - q.y
+def distance(q, p):
+    dx = 0
+    dy = 0
+    if isinstance(q, Point) and isinstance(p, Point):
+        dx = p.x - q.x
+        dy = p.y - q.y
+    elif isinstance(q, tuple) and isinstance(p, tuple):
+        dx = p[0] - q[0]
+        dy = p[1] - q[1]
     return sqrt(dx * dx + dy * dy)
