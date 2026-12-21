@@ -89,7 +89,7 @@ class Ui_MainWindow(object):
         sizePolicy.setHeightForWidth(self.levelCountSpinBox.sizePolicy().hasHeightForWidth())
         self.levelCountSpinBox.setSizePolicy(sizePolicy)
         self.levelCountSpinBox.setMinimum(1)
-        self.levelCountSpinBox.setMaximum(10)
+        self.levelCountSpinBox.setMaximum(20)
         self.levelCountSpinBox.setObjectName("levelCountSpinBox")
         self.funcGridLayout.addWidget(self.levelCountSpinBox, 11, 0, 1, 1)
         self.xMinLabel = QtWidgets.QLabel(self.centralWidget)
