@@ -8,6 +8,7 @@ from levelcurves.gradientmethod import level_curves_gradient_method
 import time
 from math import *
 from mainwindow.converttocallable import convert_to_callable
+from pathlib import Path
 
 
 def visualize(proposed_method_data, marching_squares_data, gradient_method_data, domain_data):
@@ -152,7 +153,13 @@ def visualize(proposed_method_data, marching_squares_data, gradient_method_data,
 
     fig.subplots_adjust(left=0.05, right=0.97, bottom=0.12, top=0.95, wspace=0.25)
 
-    plt.savefig(f"output_img/comparison_{domain_data['test_num']}.png", dpi=dpi)
+    output_dir = "output_img"
+    filename = f"comparison_{domain_data['test_num']}.png"
+
+    output_path = Path.cwd().joinpath(output_dir, filename)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+
+    plt.savefig(output_path, dpi=dpi)
 
 
 if __name__ == "__main__":
