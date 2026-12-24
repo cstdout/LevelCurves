@@ -20,6 +20,7 @@ def make_generator(x, y, z, threads, chunk_size=None):
         workers = threads or os.cpu_count() or 1
         per_axis = max(2, math.ceil(math.sqrt(workers * 4)))
         chunk_size = max(16, math.ceil(max(z.shape) / per_axis))
+    print("Worker count for marching squares: ", workers)
     return contour_generator(x, y, z, name="threaded", line_type=LineType.Separate,
                              chunk_size=chunk_size, thread_count=threads)
 
