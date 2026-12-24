@@ -64,7 +64,7 @@ def visualize(proposed_method_data, marching_squares_data, gradient_method_data,
     ax1.text(x_max - 0.5, 0.4, "X", fontsize=14)
     ax1.text(0.4, y_max - 0.5, "Y", fontsize=14)
 
-    ax1.text(0.5, -0.15, gradient_method_data["time"], transform=ax1.transAxes, ha="center", va="top", fontsize=10)
+    ax1.text(0.5, -0.15, proposed_method_data["time"], transform=ax1.transAxes, ha="center", va="top", fontsize=10)
 
     # Ticks
     ax1.set_xticks(range(int(x_min), int(x_max) + 1))
@@ -103,7 +103,7 @@ def visualize(proposed_method_data, marching_squares_data, gradient_method_data,
     ax2.text(x_max - 0.5, 0.4, "X", fontsize=14)
     ax2.text(0.4, y_max - 0.5, "Y", fontsize=14)
 
-    ax2.text(0.5, -0.15, proposed_method_data["time"], transform=ax2.transAxes, ha="center", va="top", fontsize=10)
+    ax2.text(0.5, -0.15, gradient_method_data["time"], transform=ax2.transAxes, ha="center", va="top", fontsize=10)
 
     # Ticks
     ax2.set_xticks(range(int(x_min), int(x_max) + 1))
