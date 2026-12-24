@@ -163,13 +163,13 @@ if __name__ == "__main__":
             "proposed_func_str": "(x*y)**3 + x * y",
             "levels": (5, 10, 20),
             "z_start": 0.5,
-            "z_step": 1.5
+            "z_step": 0.1
         },
         {
             "proposed_func_str": "x**2 + y**2 + x * y",
             "levels": (5, 10, 20),
             "z_start": 0.5,
-            "z_step": 1.5
+            "z_step": 0.1
         },
         {
             "proposed_func_str": "cos(x) * sin(y)",
