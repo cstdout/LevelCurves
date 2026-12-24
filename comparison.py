@@ -74,13 +74,10 @@ def visualize(proposed_method_data, marching_squares_data, gradient_method_data,
     ax1.set_aspect("equal")
 
     ax2 = fig.add_subplot(1, 3, 2)
-    i = z_start
     for (level, lines) in gradient_method_data["curves"]:
         for line in lines:
-            rgba = cmap(norm(i))
+            rgba = cmap(norm(level))
             ax2.plot(line[:, 0], line[:, 1], color=to_hex(rgba), lw=1.1)
-
-    i += z_step
 
     ax2.set_title("Gradient-based method")
     # Set limits
@@ -113,13 +110,10 @@ def visualize(proposed_method_data, marching_squares_data, gradient_method_data,
     ax2.set_aspect("equal")
 
     ax3 = fig.add_subplot(1, 3, 3)
-    i = z_start
     for (level, lines) in marching_squares_data["curves"]:
         for line in lines:
-            rgba = cmap(norm(i))
+            rgba = cmap(norm(level))
             ax3.plot(line[:, 0], line[:, 1], color=to_hex(rgba), lw=1.1)
-
-    i += z_step
 
     ax3.set_title("Marching Squares ContourPy approach")
     # Set limits
