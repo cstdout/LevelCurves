@@ -57,7 +57,7 @@ class LevelCurvesDetection:
         R = y_max
         mid = 0
         while abs(L - R) > self.EPS:
-            mid = (L + (R - L) / 2.0)
+            mid = (L + (R - L) * 0.5)
             val = self.function_at_level(x0, mid, z0)
             if is_increasing and val < 0 or not is_increasing and val > 0:
                 L = mid
